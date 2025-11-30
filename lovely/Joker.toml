@@ -1,0 +1,16 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = -1
+
+[[patches]]
+[patches.pattern]
+target = "card.lua"
+pattern = "if self.ability.effect == 'Stone Card' then"
+position = "before"
+payload = """
+if next(find_joker('Uryuom')) then
+
+end
+"""
+match_indent = true

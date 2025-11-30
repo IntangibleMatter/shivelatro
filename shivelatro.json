@@ -1,0 +1,13 @@
+{
+	"id": "shivelatro",
+	"name": "Shivelatro",
+	"author": ["IntangibleMatter"],
+	"description": "A mod based on El Goonish Shive.",
+	"prefix": "shivelatro",
+	"main_file": "main.lua",
+	"priority": 0,
+	"badge_colour": "334366",
+	"badge_text_colour": "e0eaf",
+	"version": "0.1.0",
+	"dependencies": []
+}
